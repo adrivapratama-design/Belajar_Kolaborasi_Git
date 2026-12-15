@@ -1,2 +1,2 @@
 nama = "Adriva Pratama"
-status = "Versi Master"
+status = "Versi Ganteng"
